@@ -142,6 +142,6 @@ If you're experiencing hair symbolism, be it in dreams or in the stories you wri
 * What is the emotional dynamic? How did this symbolism make me feel?
 * What part of me is changing?
 
-These questions alone are enough to get you moving in the right direction. If you want more help with connecting to your intuition and using your findings to impact not only your creativity but also your life, you may also find helpful tips in my book [Traveling by Starlight: Learning to Trust My Intuition as an Empathic Creative](https://payhip.com/b/gxAZ5).
+These questions alone are enough to get you moving in the right direction. If you enjoyed this essay and want to explore more of how to use your intuition to impact not only your creativity but also your life, you may also like my book [Traveling by Starlight: Learning to Trust My Intuition as an Empathic Creative](https://payhip.com/b/gxAZ5).
 
 
