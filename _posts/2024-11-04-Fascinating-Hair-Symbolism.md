@@ -136,7 +136,7 @@ It could also represent the confidence and ease that comes with aligning more cl
 
 # If You're Having Dreams About Hair, Your Current Identity Probably Isn't Working for You
 
-If you're experiencing hair symbolism, be it in dreams or in the stories you write, that's usually because something about you or the way you see yourself is shifting. If you're noticing this pattern, you can start unraveling what's going on simply by taking some detailed notes on what it was like to expereince the symbolism and then asking yourself: 
+If you're experiencing hair symbolism, be it in dreams or in the stories you write, that's usually because something about you or the way you see yourself is shifting. If you're noticing this pattern, you can start unraveling what's going on simply by taking some detailed notes on what it was like to experience the symbolism and then asking yourself: 
 
 * What does this mean to me based on my lived experience?
 * What is the emotional dynamic? How did this symbolism make me feel?
@@ -144,24 +144,4 @@ If you're experiencing hair symbolism, be it in dreams or in the stories you wri
 
 These questions alone are enough to get you moving in the right direction. If you want more help with connecting to your intuition and using your findings to impact not only your creativity but also your life, you may also find helpful tips in my book [Traveling by Starlight: Learning to Trust My Intuition as an Empathic Creative](https://payhip.com/b/gxAZ5).
 
-# My Own Journey With Identity
-
-So as I write characters who are shedding previous identities, I’m in the process of shedding my own identity as well. 
-
-Over the years, I’ve found maintaining tight control over my online identity and persona, a.k.a “Brand”, very challenging. A long time ago, I was the webcomic girl. Then I became the INFP productivity girl. Then I became more about general productivity and mindful living. All of those things are parts of me, but now I'm shedding all of those strict identities.
-
-My rawest self is an intuitive writer and artist. While working from that space, I am productive and mindful, and I use what I know about myself to my advantage. But at the end of day, I'm still an intuitive creative. I'll never be able to fit myself into the well-polished box of the typical online business owner.
-
-However I do appreciate how the parts of myself that I decide to let go of are never truly gone. Those things still shape and influence who I am growing into. 
-
-And if you're feeling adventurous, here are some of my other posts about my dreams and their meanings:
-
-- [How I Learned that the Standard Definition of Success Is Not for Me](https://arcadiapage.com/2025-04-14-how-I-learned-that-the-standard-definition-of-success-is-not-for-me/)
-- [From Seeking to Surrender – A Journey of Self-Integration](https://arcadiapage.com/2025-03-24-From-Seeking-to-Surrender-a-Journey-of-Self-Integration/)
-- [That One Time I Stole the Body of Some Random Guy](https://arcadiapage.com/2025-05-29-that-time-I-stole-some-guys-body/)
-- [Creative Fire is Classic. Just Don't Get Burned.](https://arcadiapage.com/2025-06-11-creative-fire-is-classic-do-not-get-burned/)
-- [Entre Chien et Loup: An essay composed of White Wolf dreams gathered from dusk to dawn.](https://arcadiapage.com/2026-08-07-between-dog-and-wolf/)
-- [Dragons, Creative Flow Secrets, and an Encore](https://arcadiapage.com/2025-10-17-dragons-and-creative-flow-secrets/)
-- [The Journey of Recollecting the Lost Pieces of Myself](https://arcadiapage.com/2025-10-14-recollecting-the-lost-pieces-of-myself/)
-  
 
